@@ -1,0 +1,19 @@
+{
+  "name": "authorized-partner-signup-automation",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright automation of the multi-step agent signup flow on https://authorized-partner.vercel.app",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:signup": "playwright test tests/signup_automation_script.spec.js",
+    "test:headed": "playwright test tests/signup_automation_script.spec.js --headed",
+    "test:validation": "playwright test tests/signup_validation.spec.js",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}

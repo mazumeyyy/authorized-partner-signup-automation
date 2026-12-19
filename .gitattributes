@@ -1,0 +1,7 @@
+# Normalise line endings; never touch binary deliverables
+* text=auto
+*.bat text eol=crlf
+*.pdf binary
+*.mp4 binary
+*.webm binary
+*.png binary
